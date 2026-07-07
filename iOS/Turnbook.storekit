@@ -1,0 +1,28 @@
+{
+  "identifier" : "Turnbook",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "1100001",
+      "localizations" : [
+        {
+          "description" : "Unlock Wood movement and drying-time reference calculator",
+          "displayName" : "Turnbook Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.shimondeitel.woodturninglog.pro",
+      "referenceName" : "Turnbook Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
